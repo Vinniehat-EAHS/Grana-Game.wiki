@@ -82,8 +82,6 @@ Upon winning the game, a new screen will appear congratulating the player. It sh
 
 **App Graphics**
 
-![](https://user-images.githubusercontent.com/13600763/162629978-c8c84bb6-2aaa-4b6b-a554-31c023ce70b0.png)![](https://user-images.githubusercontent.com/13600763/162629979-031b359c-9352-4f44-91e1-a240898c8b1f.png)
-
 The graphics of the application are intended to be bright and eye-catching, using the complementary colors blue and orange. Many of the assets use the same shiny orange tiles as the in-game keyboard to introduce thematic consistency across the user interface. The screentone background adds to the fun and bright style of the rest of the app.
 
 # **Resources Used**
