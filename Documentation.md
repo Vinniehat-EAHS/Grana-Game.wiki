@@ -66,7 +66,7 @@ This is the first screen users see when they open the app. From here, users are 
 ## **Tutorial**
 The tutorial screen has an overview of the game’s rules and goals. They can return to the main menu by clicking the menu icon in the top left corner.
 
-## **Level Select
+## **Level Select**
 The level select displays an overview of all of the game’s available levels, with locked level’s being grayed out. Clicking on one of the levels will begin a game, which will take the player to the Gameplay Screen.
 
 ## **Gameplay Screen**
