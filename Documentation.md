@@ -25,7 +25,7 @@ Development Requirements:
 	- Version 2021.3.12f1
 - Android Platform 28 SDK (Pie) or iOS emulator
 
-In order to build you will need Android Studio for Mac or Windows. Upon opening the file in Android Studio, download all necessary packages by running 'flutter pub get' in the console. You will need to execute a debug version of either the FBLARoverAgenda.Android or FBLARoverAgenda.iOS project either on a simulator or by connecting an Android mobile device that has Developer Options and Enable USB debugging turned on.
+In order to build you will need Unity for Mac or Windows. You will need to execute a debug version of the project either on a simulator or by connecting an Android mobile device that has Developer Options and Enable USB debugging turned on.
 
 
 # **Project Requirements**
