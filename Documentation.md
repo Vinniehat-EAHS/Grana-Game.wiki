@@ -11,7 +11,7 @@ Welcome to the Grana-Game wiki!
 **2022-23**
 # **Running the App**
 
-This mobile application was developed in Dart using Android Studio and the Flutter Platform on Microsoft Windows. Contained within the competition submission is a folder named “FBLARoverAgenda” that contains a signed APK that was created for Android and iOS phones and emulators. Simply install the APK to your mobile device and run.
+This mobile application was developed in C# using Unity and Visual Studio/Rider on Microsoft Windows. Contained within the competition submission is a folder named “Grana” that contains a signed APK that was created for Android and iOS phones and emulators. Simply install the APK to your mobile device and run.
 
 
 
