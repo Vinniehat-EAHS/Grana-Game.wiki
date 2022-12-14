@@ -58,29 +58,29 @@ Our planning and development process utilized the Scrum Agile methodology, a com
 
 - At the end of each sprint we would review whether the code was production-ready through the creation of a pull request.  While the pull request was open the team reviewed changes to production code. If the team warranted that the code was ready to commit to production, a pull request was accepted and merged into the master branch.
 
-# Screenshots
+# Screens and Navigation
 
 ## **Main Menu**
 This is the first screen users see when they open the app. From here, users are able to navigate to the level select screen or select the tutorial.
 
-##**Tutorial**
+## **Tutorial**
 The tutorial screen has an overview of the game’s rules and goals. They can return to the main menu by clicking the menu icon in the top left corner.
 
-##**Level Select
+## **Level Select
 The level select displays an overview of all of the game’s available levels, with locked level’s being grayed out. Clicking on one of the levels will begin a game, which will take the player to the Gameplay Screen.
 
-##**Gameplay Screen**
+## **Gameplay Screen**
 On the Gameplay Screen, players will be faced with the level’s unique base word, an input box and keyboard, a scoreboard, and a timer. Players can submit anagrams to add to their point total by typing in their words and pressing the submit button. If the word is a valid unused anagram, the text box will clear and the appropriate points will be added to the player’s score. Otherwise, the invalid word will be indicated by an error notification sound. The game runs until the timer reaches zero, at which point the user is taken to the Win Screen.
 
 At any point, the user may pause the game by pressing the Pause button in the top left corner of the screen.
 
-##**Pause Menu**
+## **Pause Menu**
 Pausing the game stops the in-game timer and pulls up a pause menu. From here, users can quit the level or resume the game, returning to the Gameplay Screen.
 
-##**Win Screen
+## **Win Screen**
 Upon winning the game, a new screen will appear congratulating the player. It shows the score, word, definition, and leaderboard for this level. Players can return to the Level Select by clicking the exit button in the top right.
 
-**App Graphics**
+# **App Graphics**
 
 The graphics of the application are intended to be bright and eye-catching, using the complementary colors blue and orange. Many of the assets use the same shiny orange tiles as the in-game keyboard to introduce thematic consistency across the user interface. The screentone background adds to the fun and bright style of the rest of the app.
 
